@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+.btn {
+  background-color: #fd6e0a;
+  color: white;
+  border: none;
+  padding: 18px 36px;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+header {
+  background-color: #fff8f3;
+  background: url("../images/developer.png"), url("../images/header_bg.png"), #fff8f3;
+  background-position: top left, bottom right;
+  background-repeat: no-repeat;
+  padding-top: 51px;
+}
+nav {
+  max-width: 1140px;
+  width: 71%;
+  /* border: 1px solid red; */
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+nav .menu {
+  display: flex;
+  list-style: none;
+  gap: 51px;
+  align-items: center;
+}
+nav .menu a {
+  text-decoration: none;
+  color: #474747;
+  font-size: 20px;
+}
+
+#banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 46px auto 0;
+  max-width: 1140px;
+  
+}
+#banner .banner-content{
+  max-width: 585px;
+}
+.banner-content h2 {
+  font-size: 45px;
+  font-weight: 600;
+  color: #474747;
+  margin-bottom: 5px;
+}
+.banner-content h1 {
+  font-size: 85px;
+  font-weight: 700;
+  color: #181818;
+  margin-bottom: 20px;
+}
+.banner-content p {
+  font-size: 18px;
+  color: #757575;
+  margin-bottom: 30px;
+  line-height: 30px;
+}
+.banner-left {
+  max-width: 500px;
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+#banner .banner-image img {
+  max-width: 584px;
+  vertical-align: middle;
+}
