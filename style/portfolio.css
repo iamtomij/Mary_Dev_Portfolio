@@ -6,6 +6,7 @@
 body {
   font-family: "Poppins", sans-serif;
 }
+/*============ Navbar Start=========== */
 .btn {
   background-color: #fd6e0a;
   color: white;
@@ -16,9 +17,14 @@ body {
   font-weight: bold;
   cursor: pointer;
 }
+.section-heading {
+  max-width: 827px;
+  text-align: center;
+}
 header {
   background-color: #fff8f3;
-  background: url("../images/developer.png"), url("../images/header_bg.png"), #fff8f3;
+  background: url("../images/developer.png"), url("../images/header_bg.png"),
+    #fff8f3;
   background-position: top left, bottom right;
   background-repeat: no-repeat;
   padding-top: 51px;
@@ -26,7 +32,6 @@ header {
 nav {
   max-width: 1140px;
   width: 71%;
-  /* border: 1px solid red; */
   margin: auto;
   display: flex;
   justify-content: space-between;
@@ -42,16 +47,17 @@ nav .menu a {
   color: #474747;
   font-size: 20px;
 }
+/* ===========Navbar End =========== */
 
+/* =========== Banner Start ========== */
 #banner {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin: 46px auto 0;
   max-width: 1140px;
-  
 }
-#banner .banner-content{
+#banner .banner-content {
   max-width: 585px;
 }
 .banner-content h2 {
@@ -61,8 +67,8 @@ nav .menu a {
   margin-bottom: 5px;
 }
 .banner-content h1 {
-  font-size: 85px;
-  font-weight: 700;
+  font-size: 80px;
+  font-weight: 800;
   color: #181818;
   margin-bottom: 20px;
 }
@@ -85,4 +91,45 @@ nav .menu a {
 #banner .banner-image img {
   max-width: 584px;
   vertical-align: middle;
+}
+/* ==========Banner End ========== */
+
+/* ============About Section Start =========== */
+
+#about {
+  padding-top: 130px;
+}
+.about-container {
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #fff8f3;
+  padding: 131px 156px;
+}
+
+.section-heading h2 {
+  font-size: 35px;
+  color: #181818;
+  margin-bottom: 30px;
+}
+.section-heading p {
+  font-size: 18px;
+  color: #757575;
+  line-height: 30px;
+  margin-bottom: 30px;
+}
+.about-info {
+  display: flex;
+  justify-content: space-around;
+}
+.info-card p {
+  font-size: 20px;
+  line-height: 30px;
+  color: #757575;
+}
+.info-card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #474747;
 }
